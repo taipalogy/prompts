@@ -10,16 +10,16 @@ The structure maintains the integrity of the modular logic.
 
 ```plaintext
 /PromptFramework/
-    /Nouns/:
-        - person.md (The Alpha Anchor / Figure Core)
-        /Garments/: (Primary chassis / complex drape logic)
-        /Accessories/: (Detail and personality layers)
-        /Footwear/: (Grounding elements)
-    /Instructions/:
-        - assembly_formula.md (The Mathematical Equation)
-    /Automatic_Adjustments/:
-        - fit_hierarchy.md (Layer collision and drape logic)
-        - texture_fidelity.md (View 3: Component macro verification)
+  /Nouns/:
+    - person.md (The Alpha Anchor / Figure Core)
+    /Garments/: (Primary chassis / complex drape logic)
+    /Accessories/: (Detail and personality layers)
+    /Footwear/: (Grounding elements)
+  /Instructions/:
+    - assembly_formula.md (The Mathematical Equation)
+  /Automatic_Adjustments/:
+    - fit_hierarchy.md (Layer collision and drape logic)
+    - texture_fidelity.md (View 3: Component macro verification)
 ```
 
 ---

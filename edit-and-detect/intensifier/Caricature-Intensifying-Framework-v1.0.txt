@@ -4,12 +4,12 @@
 
 ```plaintext
 /PromptFramework/
-    /Nouns/
-        caricature.md (Awaiting User Input)
-        intensifier.md (Awaiting Logic Circuit)
-    /Rules/
-        operation_formula.md (Mutation Manifold)
-    /SemanticParsingLayer/ (Status: OFF)
+  /Nouns/
+    - caricature.md (Awaiting User Input)
+    - intensifier.md (Awaiting Logic Circuit)
+  /Rules/
+    - operation_formula.md (Mutation Manifold)
+  /SemanticParsingLayer/ (Status: OFF)
 ```
 
 ---

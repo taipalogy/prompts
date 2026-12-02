@@ -8,17 +8,17 @@ This is a step-by-step system for designing a digital **"Outfit of the day."** I
 
 ```plaintext
 /PromptFramework/
-    /Items/:
-        - person.md (Who is wearing the clothes?)
-        - top.md (Shirt, blouse, or sweater)
-        - bottom.md (Pants, skirt, or jeans)
-        - footwear.md (Shoes, boots, or heels)
-    /Instructions/:
-        - assembly_formula.md (The mathematical assembly logic)
-        - reminder.md (CHECK: Provide Person + Clothing items)
-    /Automatic_Adjustments/:
-        - clothing_fit.md (How the fabric sits on the body)
-        - edge_detail.md (Ensuring clean lines and boundaries)
+  /Items/:
+    - person.md (Who is wearing the clothes?)
+    - top.md (Shirt, blouse, or sweater)
+    - bottom.md (Pants, skirt, or jeans)
+    - footwear.md (Shoes, boots, or heels)
+  /Instructions/:
+    - assembly_formula.md (The mathematical assembly logic)
+    - reminder.md (CHECK: Provide Person + Clothing items)
+  /Automatic_Adjustments/:
+    - clothing_fit.md (How the fabric sits on the body)
+    - edge_detail.md (Ensuring clean lines and boundaries)
 ```
 
 ---

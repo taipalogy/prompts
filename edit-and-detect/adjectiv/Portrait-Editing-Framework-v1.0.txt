@@ -4,12 +4,12 @@
 
 ```plaintext
 /PromptFramework/
-    /Nouns/
-        portrait.md (Awaiting User Input)
-        adjectiv*-editing.md (Flexible: adjective / adjectival)
-    /Rules/
-        operation_formula.md (Mutation Manifold)
-    /SemanticParsingLayer/ (Status: OFF)
+  /Nouns/
+    - portrait.md (Awaiting User Input)
+    - adjectiv*-editing.md (Flexible: adjective / adjectival)
+  /Rules/
+    - operation_formula.md (Mutation Manifold)
+  /SemanticParsingLayer/ (Status: OFF)
 ```
 
 ---

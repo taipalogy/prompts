@@ -10,21 +10,21 @@ The directory organizes the five machines by their physical placement and functi
 
 ```plaintext
 /PromptFramework/
-    /Nouns/:
-        - node_0_core.md (Torso + Head / Central Command)
-        /Lateral_Units/:
-            - node_1_right.md (Right Arm / Right Side Manipulator)
-            - node_2_left.md (Left Arm / Left Side Manipulator)
-        /Grounding_Units/:
-            - node_3_right.md (Right Leg / Right Side Support)
-            - node_4_left.md (Left Leg / Left Side Support)
-    /Instructions/:
-        - assembly_formula.md (Mathematical Fusion)
-        - synthesis_process.md (4-Step Integration Sequence)
-        - reminder.md (CHECK: Provide exact 5 machine operands)
-    /Automatic_Adjustments/:
-        - connection_lock.md (Zero-gap joint and pivot alignment)
-        - texture_sync.md (Unified material and paint-scheme matching)
+  /Nouns/:
+    - node_0_core.md (Torso + Head / Central Command)
+    /Lateral_Units/:
+      - node_1_right.md (Right Arm / Right Side Manipulator)
+      - node_2_left.md (Left Arm / Left Side Manipulator)
+    /Grounding_Units/:
+      - node_3_right.md (Right Leg / Right Side Support)
+      - node_4_left.md (Left Leg / Left Side Support)
+  /Instructions/:
+    - assembly_formula.md (Mathematical Fusion)
+    - synthesis_process.md (4-Step Integration Sequence)
+    - reminder.md (CHECK: Provide exact 5 machine operands)
+  /Automatic_Adjustments/:
+    - connection_lock.md (Zero-gap joint and pivot alignment)
+    - texture_sync.md (Unified material and paint-scheme matching)
 ```
 
 ---

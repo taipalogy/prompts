@@ -10,14 +10,14 @@ https://x.com/i/status/2010024069874512106
 
 ```
 /PromptFramework/  
-  ├── /Verbs/  
-  │     ├── compose.md  
-  ├── /Arguments/  
-  │     ├── figurine.md  
-  ├── /Slots/  
-  │     ├── slots.md  
-  ├── /Rules/  
-  │     ├── rules.md  
+  /Verbs/  
+    - compose.md  
+  /Arguments/  
+    - figurine.md  
+  /Slots/  
+    - slots.md  
+  /Rules/  
+    - rules.md  
 
 ```
 
