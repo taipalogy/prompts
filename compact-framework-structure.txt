@@ -1,0 +1,84 @@
+# Compact Framework Structure
+
+## 1. Folder Structure
+```
+/PromptFramework/
+  /Verbs/
+    - action.md
+  /Arguments/
+    - subject.md
+    - object.md
+  /Rules/
+    - sentence_structure.md
+```
+
+---
+
+## 2. Minimal Components
+
+### 1. Verbs Folder
+- **File**: `action.md`  
+  - **Purpose**: Centralized file for all verbs.
+  - **Contents**:  
+    ```markdown
+    # Verb: Action
+    - eat (valency: 2)
+    - run (valency: 1)
+    - give (valency: 3)
+    ```
+  - **Example Templates**:  
+    - Valency 1: "{{subject}} runs."  
+    - Valency 2: "{{subject}} eats {{object}}."  
+    - Valency 3: "{{subject}} gives {{object}} to {{indirect_object}}."
+
+### 2. Arguments Folder
+- **File**: `subject.md`  
+  - **Purpose**: Store subject options.
+  - **Contents**:  
+    ```markdown
+    # Subjects
+    - John
+    - Mary
+    - A bird
+    ```
+
+- **File**: `object.md`  
+  - **Purpose**: Store object options (can serve as both direct and indirect objects).  
+  - **Contents**:  
+    ```markdown
+    # Objects
+    - an apple
+    - a book
+    - a nest
+    ```
+
+### 3. Rules Folder
+- **File**: `sentence_structure.md`  
+  - **Purpose**: Define sentence construction rules based on verb valency.  
+  - **Contents**:  
+    ```markdown
+    # Sentence Construction Rules
+    - Valency 1 (Intransitive): Requires subject.
+      Template: "{{subject}} {{verb}}."
+    - Valency 2 (Transitive): Requires subject and direct object.
+      Template: "{{subject}} {{verb}} {{object}}."
+    - Valency 3 (Ditransitive): Requires subject, direct object, and indirect object.
+      Template: "{{subject}} {{verb}} {{object}} to {{indirect_object}}."
+    ```
+
+---
+
+## How It Works
+1. **Verb Selection**: Choose a verb from `action.md` and note its valency.
+2. **Argument Filling**: Select appropriate arguments from `subject.md` and `object.md`.
+3. **Apply Rules**: Use `sentence_structure.md` to combine components into a sentence template.
+
+---
+
+## Example Use Case
+1. **Verb**: *give* (Valency: 3).  
+2. **Subject**: *Mary*.  
+3. **Direct Object**: *a book*.  
+4. **Indirect Object**: *John*.  
+5. **Rule Applied**: Valency 3.  
+6. **Result**: *Mary gives a book to John.*
