@@ -1,0 +1,55 @@
+# Dual-Object Transformation Framework
+
+## **1. Folder Structure**
+
+```plaintext
+/PromptFramework/
+  /Objects/
+    - object1.md (Awaiting User Input)
+    - object2.md (Awaiting User Input)
+  /Rules/
+    - operation_formula.md (Mutation Manifold)
+  /SemanticParsingLayer/ (Status: OFF)
+
+```
+
+---
+
+## **2. Core Objects & Logic**
+
+**A. Object 1: Primary Entity**
+
+* **File:** `object1.md`
+* **Status:** **Empty.** Awaiting your input for core subject primitives, baseline structures, or foundational definitions.
+
+**B. Object 2: Secondary Entity / Modifier**
+
+* **File:** `object2.md`
+* **Status:** **Empty.** Awaiting your input for secondary context, target constraints, comparative data, or transformation parameters.
+
+---
+
+## **3. The Three Equations**
+
+1. **Open Composition (Open-Ended):**
+
+$$[Object_1] + [Object_2] \rightarrow$$
+
+
+2. **Closed Action Pipeline (Formula Followed by Action):**
+
+$$([Object_1] + [Object_2]) \rightarrow [Action] = Final\_result$$
+
+
+3. **Scoped Pre-Transform (Nested Action Expression):**
+
+$$[Object_1] + Action([Object_2]) = Final\_result$$
+
+
+
+**Evaluation Process:**
+
+1. **Extraction:** Identify the core primitives, constraints, and attributes from `object1.md` and `object2.md`.
+2. **Expression Selection:** Select one of the three equation modes based on execution intent—whether to leave synthesis open-ended, apply `[Action]` globally after merging both entities, or isolate `Action(...)` onto `object2` prior to composition.
+3. **Modification & Action Binding:** Resolve operator precedence according to `operation_formula.md` and execute any active `Action` transformations.
+4. **Result Generation:** Output the resolved **Final_result** (or pass the unclosed pairing forward in Mode 1).

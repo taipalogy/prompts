@@ -1,0 +1,67 @@
+# Discrete Phrase Composing Framework
+
+## Folder Structure
+
+```
+/PhraseFramework/  
+  /Verbs/  
+    - compose.md  
+  /Arguments/  
+    - phrases.md  
+  /Slots/  
+    - slots.md  
+  /Rules/  
+    - rules.md  
+
+```
+
+---
+
+### /Verbs/compose.md
+
+* **Purpose:** Synthesizes 3 to 5 discrete, immutable phrases into a single, cohesive sentence or paragraph while highlighting the integrated phrases.
+* **Valency:** **1** (Transitive, requires the object **phrases**).
+* **Usage:**
+* **Input:** `"Compose [3, 4, or 5 discrete phrases]"`
+* **Process:** Evaluates the exact count and semantic relationship of the incoming phrases (`[P1]` through `[P3]`/`[P4]`/`[P5]`), wraps each exact phrase in bold markdown (`**`), and weaves them into a grammatically fluid sentence or paragraph without altering the phrases themselves.
+* **Output:** A single synthesized sentence or paragraph containing the highlighted phrases. **No raw input echo, preamble, or supplementary commentary is permitted.**
+
+
+
+---
+
+### /Arguments/phrases.md
+
+**Dynamic Target Templates**
+
+* **Sentence Mode (Default for 3 closely related phrases):** `"[Connective tissue] **[P1]** [connective tissue] **[P2]** [connective tissue] **[P3]**."`
+* **Paragraph Mode (Default for 4–5 phrases or complex concepts):** `"[Introductory clause] **[P1]** [transitional clause] **[P2]**. [Elaborative clause] **[P3]** [connective tissue] **[P4]** [optional: and **[P5]**]."`
+
+**Allowed Action Verb**
+
+* **compose** (Exclusively allowed)
+
+---
+
+### /Slots/slots.md
+
+**Object Slot Definitions**
+
+* **[P1] – [P3] (Mandatory Phrase Slots):** The first three discrete phrases extracted from the incoming raw prompt. These represent the core semantic anchors of the composition.
+* **[P4] – [P5] (Conditional Phrase Slots):** Optional fourth and fifth discrete phrases, activated strictly when the raw prompt provides 4 or 5 inputs.
+* **[CONNECTIVE] (Syntactic Glue Slot):** Dynamic grammatical transitions, articles, prepositions, and verbs generated to bind the immutable `[P_n]` slots into natural prose. **Prohibited:** Altering punctuation, spelling, or word order inside any `[P_n]` slot.
+
+---
+
+### /Rules/rules.md
+
+**Composition & Formatting Rules**
+
+1. **Phrase Immutability:** Every incoming phrase (`[P1]` through `[P5]`) must appear in the final output character-for-character as provided. No paraphrasing, conjugation, or internal modification is allowed.
+2. **Input Exclusion:** The raw, unformatted incoming prompt list must never be repeated, echoed, or displayed in the output.
+3. **Cardinality Constraint:** The framework only accepts 3, 4, or 5 discrete phrases. If fewer than 3 or more than 5 are provided, execution halts.
+4. **Mandatory Highlighting:** Every integrated phrase must be enclosed in double asterisks (`**phrase**`) within the generated text to visually distinguish it from the connective prose.
+5. **Output Scope:** The final deliverable must be strictly either one complete sentence or one cohesive paragraph.
+6. **Zero-Explication Guardrail:** Output only the composed sentence or paragraph. Titles, labels (e.g., "Output:"), explanations, and conversational filler are strictly prohibited.
+
+---

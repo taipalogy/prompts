@@ -1,4 +1,4 @@
-# Compact Framework Structure
+# Compact Prompt-Driven Framework Structure
 
 ## 1. Folder Structure
 ```
