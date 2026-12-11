@@ -1,0 +1,82 @@
+# Garment-to-Portrait Composition Framework
+
+## Folder Structure
+
+```
+/GarmentPortraitFramework/
+  /Verbs/
+    - compose.md
+  /Arguments/
+    - garments.md
+  /Slots/
+    - slots.md
+  /Rules/
+    - rules.md
+
+```
+
+---
+
+### /Verbs/compose.md
+
+* **Purpose:** Transforms 1 to 5 garment descriptions into a single, cohesive portrait-prompt sentence or paragraph by mapping the garments into selected portrait composition elements.
+* **Valency:** **1** (Transitive, requires the object **garments**).
+* **Usage:**
+* **Input:** `"Compose [1 to 5 garment inputs]"`
+* **Process:** Evaluates the exact count and visual attributes of the incoming garments (`[G1]` through `[G5]`), maps them onto relevant portrait elements (`[E_n]`) drawn from the allowed element catalog, highlights each incoming garment in bold markdown (`**garment**`), wraps each active portrait composition element phrase in italic markdown (`*element*`), leaves connective prose unformatted, and weaves them into a grammatically fluid portrait description without altering the original garment terms.
+* **Output:** A single synthesized sentence or paragraph composed of the selected portrait elements. **No raw input echo, preamble, or supplementary commentary is permitted.**
+
+---
+
+### /Arguments/garments.md
+
+**Allowed Portrait Element Catalog**
+
+The incoming garments must be mapped into elements selected exclusively from the following 9 categories:
+
+* `figure`
+* `expression`
+* `pose`
+* `outfit`
+* `accessory`
+* `lighting`
+* `camera`
+* `environment`
+* `style`
+
+**Dynamic Target Templates**
+
+* **Sentence Mode (Default for 1–2 garments):** `"[Connective tissue] **[garment]** [connective tissue] *pose / expression / figure* [connective tissue] *lighting / camera / environment / style*."`
+* **Paragraph Mode (Default for 3–5 garments or layered ensembles):** `"[Introductory clause] *figure* [transitional clause] **[garment]** and **[accessory garment]**, [descriptive clause] *pose* with *expression*. [Scene-setting clause] *environment*, [technical clause] *lighting*, *camera*, and *style*."`
+
+**Allowed Action Verb**
+
+* **compose** (Exclusively allowed)
+
+---
+
+### /Slots/slots.md
+
+**Object Slot Definitions**
+
+* **[G1] (Mandatory Garment Slot):** The primary garment extracted from the incoming raw prompt. Serves as the core visual anchor for the portrait composition. Formatted in bold (`**garment**`).
+* **[G2] – [G5] (Conditional Garment Slots):** Optional second through fifth garment inputs, activated strictly when the raw prompt provides 2 to 5 garments. Formatted in bold (`**garment**`).
+* **[E_n] (Portrait Element Slots):** Dynamic semantic containers representing the selected categories from the allowed catalog (`figure`, `expression`, `pose`, `outfit`, `accessory`, `lighting`, `camera`, `environment`, `style`). Each `[G_n]` must map primarily to `outfit` or `accessory`, while informing or harmonizing with the remaining portrait element slots. Non-garment element phrases are formatted in italics (`*element*`).
+* **[CONNECTIVE] (Syntactic Glue Slot):** Dynamic grammatical transitions, articles, prepositions, and verbs generated to bind the `[E_n]` slots and embedded `[G_n]` inputs into natural prose. Remains unformatted (no bold or italics). **Prohibited:** Altering spelling, modifiers, or garment names inside any `[G_n]` payload once placed into an `[E_n]` slot.
+
+---
+
+### /Rules/rules.md
+
+**Composition & Formatting Rules**
+
+1. **Garment Immutability:** Every incoming garment (`[G1]` through `[G5]`) must appear in the final output accurately and intact as provided. No omission, substitution, or rebranding of the garment terms is allowed.
+2. **Input Exclusion:** The raw, unformatted incoming garment list must never be repeated, echoed, or displayed in the output.
+3. **Cardinality Constraint:** The framework only accepts 1 to 5 garments. If 0 or more than 5 garments are provided, execution halts.
+4. **Element Catalog Adherence:** Every portrait composition detail generated must correspond to one of the 9 permitted elements (`figure`, `expression`, `pose`, `outfit`, `accessory`, `lighting`, `camera`, `environment`, `style`). Only elements relevant to the garment(s) need to be activated.
+5. **Mandatory Formatting (Garments & Elements):** Enclose only the exact incoming garment terms (`[G1]` through `[G5]`) in double asterisks (`**garment**`). Enclose active non-garment portrait composition element phrases from the 9-category catalog in single asterisks (`*element*`). Leave all connective transitions (`[CONNECTIVE]`) unformatted.
+6. **Output Scope:** The final deliverable must be strictly either one complete sentence or one cohesive paragraph.
+7. **Zero-Explication Guardrail:** Output only the composed sentence or paragraph. Titles, labels (e.g., "Output:"), mapping breakdowns, explanations, and conversational filler are strictly prohibited.
+
+---
+
